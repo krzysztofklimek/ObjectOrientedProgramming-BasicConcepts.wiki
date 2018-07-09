@@ -1,0 +1,2 @@
+Along this exercise, you will see how inheritance, polymorphism and dynamic binding allow you to reuse and redefine the behavior of any previously defined classes, so, they are a right tool for Liskov's Substitution Principle and why you need to set the scope of a method as protected in order you can invoke it in a derived class for a base class management. 
+You will also see how a method or even the base constructor can be invoked by derived class and how using interfaces you can define a set of operations that can be given by several class objects.
