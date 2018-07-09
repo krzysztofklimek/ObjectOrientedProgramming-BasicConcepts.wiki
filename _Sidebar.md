@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki)
 
-**Information about project:*
+**Informations about project:**
 
 * [UML class diagram](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/UML-class-diagram)
 
