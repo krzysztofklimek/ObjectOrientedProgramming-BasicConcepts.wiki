@@ -14,6 +14,8 @@
 
 * [SalesBookShop class](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/SalesBookShop-class)
 
+* [FlexibleSalesBookShop class](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/FlexibleSalesBookShop-class)
+
 * [FlexibleSales Interface](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/FlexibleSales-Interface)
 
 * [SalesAuthor class](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/SalesAuthor-class)
