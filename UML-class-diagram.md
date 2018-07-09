@@ -1,0 +1,1 @@
+![](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/blob/master/UML.png)
