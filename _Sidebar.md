@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki)
+* [Home](https://github.com/krzysztofklimek/ObjectOrientedProgramming-BasicConcepts/wiki)
 
 **Informations about project:**
 
