@@ -4,21 +4,21 @@
 
 **Informations about project:**
 
-* [UML class diagram](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/UML-class-diagram)
+* [UML class diagram](https://github.com/krzysztofklimek/ObjectOrientedProgramming-BasicConcepts/wiki/UML-class-diagram)
 
-* [Book class](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/Book-class)
+* [Book class](https://github.com/krzysztofklimek/ObjectOrientedProgramming-BasicConcepts/wiki/Book-class)
 
-* [SalesBook class](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/SalesBook-class)
+* [SalesBook class](https://github.com/krzysztofklimek/ObjectOrientedProgramming-BasicConcepts/wiki/SalesBook-class)
 
-* [BookShop class](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/BookShop-class)
+* [BookShop class](https://github.com/krzysztofklimek/ObjectOrientedProgramming-BasicConcepts/wiki/BookShop-class)
 
-* [SalesBookShop class](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/SalesBookShop-class)
+* [SalesBookShop class](https://github.com/krzysztofklimek/ObjectOrientedProgramming-BasicConcepts/wiki/SalesBookShop-class)
 
-* [FlexibleSalesBookShop class](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/FlexibleSalesBookShop-class)
+* [FlexibleSalesBookShop class](https://github.com/krzysztofklimek/ObjectOrientedProgramming-BasicConcepts/wiki/FlexibleSalesBookShop-class)
 
-* [FlexibleSales Interface](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/FlexibleSales-Interface)
+* [FlexibleSales Interface](https://github.com/krzysztofklimek/ObjectOrientedProgramming-BasicConcepts/wiki/FlexibleSales-Interface)
 
-* [SalesAuthor class](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/SalesAuthor-class)
+* [SalesAuthor class](https://github.com/krzysztofklimek/ObjectOrientedProgramming-BasicConcepts/wiki/SalesAuthor-class)
 
-* [SalesPrice class](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-BasicConcepts/wiki/SalesPrice-class)
+* [SalesPrice class](https://github.com/krzysztofklimek/ObjectOrientedProgramming-BasicConcepts/wiki/SalesPrice-class)
 
